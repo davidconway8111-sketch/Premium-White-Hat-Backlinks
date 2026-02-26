@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium White Hat Backlinks | SEO Boost</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #fff;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 50px;
+            text-align: center;
+            width: 90%;
+            max-width: 700px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 32px;
+            background: linear-gradient(90deg, #00f5a0, #00d9f5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 16px;
+            color: #ddd;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .stat-box {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 20px;
+            border-radius: 15px;
+            flex: 1 1 40%;
+            min-width: 120px;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .stat-number {
+            font-size: 28px;
+            font-weight: bold;
+            color: #00f5a0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            border-radius: 50px;
+            background: linear-gradient(90deg, #00f5a0, #00d9f5);
+            color: #000;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Premium White Hat Backlinks</h1>
+        <p>Maximize your website’s Ahrefs Domain Rating (DR) and URL Rating (UR) safely with high-quality backlinks.
+            Perfect for long-term SEO growth and increased authority.</p>
+
+        <div class="stats">
+            <div class="stat-box">
+                <div class="stat-number" id="dr">0</div>
+                Domain Rating Boost
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" id="ur">0</div>
+                URL Rating Increase
+            </div>
+            <div class="stat-box">
+                <div class="stat-number" id="links">0</div>
+                High-Authority Links
+            </div>
+        </div>
+
+        <a class="btn"
+            href="https://www.fiverr.com/optirankguru/deliver-premium-white-hat-backlinks-to-maximize-dr-and-ur-for-seo-dominance"
+            target="_blank">
+            Hire Me on Fiverr
+        </a>
+    </div>
+
+    <script>
+        function animateNumber(id, endValue, duration = 2000) {
+            let el = document.getElementById(id);
+            let start = 0;
+            let stepTime = Math.abs(Math.floor(duration / endValue));
+            let counter = setInterval(function () {
+                start++;
+                el.textContent = start + "+";
+                if (start >= endValue) {
+                    clearInterval(counter);
+                }
+            }, stepTime);
+        }
+
+        animateNumber("dr", 70);
+        animateNumber("ur", 65);
+        animateNumber("links", 100);
+    </script>
+
+</body>
+
+</html>
